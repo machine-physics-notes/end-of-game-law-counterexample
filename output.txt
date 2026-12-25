@@ -1,0 +1,33 @@
+python 3.14.3
+PART 1  the profile of the theorem, exact fractions
+        the ratio D_R / delta_(R-1) on the finished profile, and the bound the proof gives for it
+  n = 2   k = 0   M =     16   slope drops below the last 1 round(s)   ratio =        1.000   proven: >=    0.0   (theorem: >= -1)   = 1/1 exactly
+  n = 2   k = 1   M =     82   slope drops below the last 1 round(s)   ratio =        5.955   proven: >=    3.0   (theorem: >= 2)   = 1465/246 exactly
+  n = 2   k = 2   M =    412   slope drops below the last 1 round(s)   ratio =       25.497   proven: >=   15.0   (theorem: >= 14)   = 107673/4223 exactly
+  n = 2   k = 3   M =   2062   slope drops below the last 1 round(s)   ratio =     2760.264   proven: >=   63.0   (theorem: >= 62)
+  n = 2   k = 4   M =  10312   slope drops below the last 1 round(s)   ratio =      445.976   proven: >=  255.0   (theorem: >= 254)
+  n = 3   k = 0   M =     36   slope drops below the last 1 round(s)   ratio =        1.000   proven: >=    0.0   (theorem: >= -1)   = 1/1 exactly
+  n = 3   k = 1   M =    255   slope drops below the last 1 round(s)   ratio =        6.071   proven: >=    3.0   (theorem: >= 2)   = 9289/1530 exactly
+  n = 3   k = 2   M =   1788   slope drops below the last 1 round(s)   ratio =       21.458   proven: >=   15.0   (theorem: >= 14)   = 2445893/113985 exactly
+  n = 3   k = 3   M =  12519   slope drops below the last 1 round(s)   ratio =      869.311   proven: >=   63.0   (theorem: >= 62)   = 3627635/4173 exactly
+  n = 4   k = 0   M =     64   slope drops below the last 1 round(s)   ratio =        1.000   proven: >=    0.0   (theorem: >= -1)   = 1/1 exactly
+  n = 4   k = 1   M =    580   slope drops below the last 1 round(s)   ratio =        6.029   proven: >=    3.0   (theorem: >= 2)   = 31471/5220 exactly
+  n = 4   k = 2   M =   5224   slope drops below the last 1 round(s)   ratio =       19.807   proven: >=   15.0   (theorem: >= 14)   = 3375775/170433 exactly
+  n = 5   k = 0   M =    100   slope drops below the last 1 round(s)   ratio =        1.000   proven: >=    0.0   (theorem: >= -1)   = 1/1 exactly
+  n = 5   k = 1   M =   1105   slope drops below the last 1 round(s)   ratio =        5.982   proven: >=    3.0   (theorem: >= 2)   = 15863/2652 exactly
+  n = 5   k = 2   M =  12160   slope drops below the last 1 round(s)   ratio =       18.368   proven: >=   15.0   (theorem: >= 14)   = 349/19 exactly
+
+PART 2  300000 random rounds of integers, n = 2 .. 8, exact
+        smallest value of max(D, delta) - D' : 0   (Lemma 11 of the paper: never negative)
+        smallest value of D' - |D - delta|   : 0   (fact (B): never negative)
+
+PART 3  smooth profiles f(x) = 1 + exp(-a / (1 - x)), 400-digit arithmetic: computed, NOT proved
+        a = 2: convex on all of [0, 1];   a = 1: convex only for x > 1/2.   Both have f'(1) = 0.
+  a = 2   n = 2   D_R / delta_(R-1)   M=10: 210.0   M=20: 3.549e+5   M=40: 6.475e+12   M=80: 5.725e+28   M=160: 8.603e+61   M=162: 1.501e+63   M=320: 4.922e+129   M=322: 3.257e+131
+  a = 2   n = 3   D_R / delta_(R-1)   M=15: 267.3   M=30: 7.353e+5   M=60: 1.548e+13   M=120: 1.477e+29   M=240: 1.045e+62   M=243: 2.321e+62   M=480: 1.167e+130   M=483: 1.805e+130
+  a = 2   n = 5   D_R / delta_(R-1)   M=25: 303.8   M=50: 8.591e+5   M=100: 1.774e+13   M=200: 1.372e+29   M=400: 1.477e+62   M=405: 1.711e+63   M=800: 5.348e+129   M=805: 9.455e+129
+  a = 1   n = 2   D_R / delta_(R-1)   M=10: 0.8449   M=20: 55.88   M=40: 2.079e+5   M=80: 5.965e+12   M=160: 1.583e+30   M=162: 6.57e+29   M=320: 3.487e+62   M=322: 5.69e+63
+  a = 1   n = 3   D_R / delta_(R-1)   M=15: 0.9091   M=30: 58.91   M=60: 4.532e+5   M=120: 5.619e+12   M=240: 7.316e+29   M=243: 8.395e+29   M=480: 4.5e+62   M=483: 3.87e+62
+  a = 1   n = 5   D_R / delta_(R-1)   M=25: 0.8174   M=50: 64.02   M=100: 4.883e+5   M=200: 9.912e+12   M=400: 1.211e+29   M=405: 1.946e+30   M=800: 1.11e+62   M=805: 2.032e+62
+
+done
