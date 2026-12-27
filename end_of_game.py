@@ -16,6 +16,9 @@ What this program does, in exact fractions wherever it says "exact":
   part 3  plays the game on two smooth profiles with 400-digit arithmetic (computed, not proved)
 
 Run:  python end_of_game.py          Python 3.11 or later; part 3 needs the package mpmath.  About a minute.
+      (Correction of 27 December 2026: "About a minute" is too long.  A run takes about a quarter of a minute, as README.md says.
+      "at each step it checks the statements the proof uses", above, is too broad: what is checked, and where, is said
+      in README.md under "Numbers".  Only this comment was changed.)
 """
 import random
 import sys

@@ -1,0 +1,38 @@
+python 3.14.3
+PART A  the finished profile of the theorem at the numbers M_k of end_of_game.py, exact fractions
+        falls of the spread between neighbouring rounds, the fall into the last round being 1 round from the end
+  n = 2   k = 1   M =     82   theorem: ratio >=    2   ratio =      5.955   falls by more than 2: 1 with product 8, times n/(n-1): 16   falls by more than 1.5: 2 with product 14.9518
+          where the falls by more than 2 are:  1 from the end: 8
+  n = 2   k = 2   M =    412   theorem: ratio >=   14   ratio =     25.497   falls by more than 2: 2 with product 211.599, times n/(n-1): 423.197   falls by more than 1.5: 2 with product 211.599
+          where the falls by more than 2 are:  1 from the end: 32, 6 from the end: 6.612
+  n = 2   k = 3   M =   2062   theorem: ratio >=   62   ratio =   2760.264   falls by more than 2: 2 with product 2013.58, times n/(n-1): 4027.17   falls by more than 1.5: 5 with product 13280.9
+          where the falls by more than 2 are:  1 from the end: 128, 6 from the end: 15.73
+  n = 2   k = 4   M =  10312   theorem: ratio >=  254   ratio =    445.976   falls by more than 2: 5 with product 792562, times n/(n-1): 1.58512e+06   falls by more than 1.5: 6 with product 1.26323e+06
+          where the falls by more than 2 are:  1 from the end: 512, 5 from the end: 5.175, 6 from the end: 23.9, 29 from the end: 5.082, 30 from the end: 2.462
+  n = 3   k = 1   M =    255   theorem: ratio >=    2   ratio =      6.071   falls by more than 2: 1 with product 8, times n/(n-1): 12   falls by more than 1.5: 2 with product 14.9598
+          where the falls by more than 2 are:  1 from the end: 8
+  n = 3   k = 2   M =   1788   theorem: ratio >=   14   ratio =     21.458   falls by more than 2: 2 with product 188.394, times n/(n-1): 282.592   falls by more than 1.5: 2 with product 188.394
+          where the falls by more than 2 are:  1 from the end: 32, 8 from the end: 5.887
+  n = 3   k = 3   M =  12519   theorem: ratio >=   62   ratio =    869.311   falls by more than 2: 4 with product 7946.68, times n/(n-1): 11920   falls by more than 1.5: 5 with product 12135.9
+          where the falls by more than 2 are:  1 from the end: 128, 7 from the end: 2.451, 8 from the end: 12.44, 55 from the end: 2.036
+
+PART B  the second case of the proof: M_0 = 4 n^2 as in end_of_game.py, M_1 = each of the first hundred multiples of n
+        above (2n+1) M_0; the profile with J_0 and J_1 in place, played at M = M_1, exact fractions
+  n = 2   M_1 = 82, 84, ..., 280:   second case for 48 of 100;   first of them M_1 = 88 with ratio 3.091 = 34/11;   smallest ratio in the first case 3.000 (M_1 = 112), in the second case 2.154 (M_1 = 164);   the theorem asks for at least 2
+  n = 3   M_1 = 255, 258, ..., 552:   second case for 51 of 100;   first of them M_1 = 270 with ratio 2.800 = 14/5;   smallest ratio in the first case 3.000 (M_1 = 360), in the second case 2.090 (M_1 = 453);   the theorem asks for at least 2
+
+PART C  the computed profile is the function of the theorem cut off after finitely many intervals
+  n = 2   intervals J_k: 5   largest M: 10312   slope at the very end: 2^-25   (so f'(1) < 0 for the computed function)
+  n = 3   intervals J_k: 4   largest M: 12519   slope at the very end: 2^-16   (so f'(1) < 0 for the computed function)
+  n = 4   intervals J_k: 3   largest M: 5224   slope at the very end: 2^-9   (so f'(1) < 0 for the computed function)
+  n = 5   intervals J_k: 3   largest M: 12160   slope at the very end: 2^-9   (so f'(1) < 0 for the computed function)
+
+PART D  f(x) = 1 + exp(-a / (1 - x)), 400-digit arithmetic, every number of rounds R from 3 to 61, M = n R
+  a = 2   n = 2   ratio at M = 6: 4.317, at M = 122: 1.214e+46   it falls from one M to the next in 10 of 58 steps;   first: 2.566e+6 at M = 22 to 1.369e+6 at M = 24;   steepest: 6.763e+18 at M = 56 to 3.542e+17 at M = 58
+  a = 2   n = 3   ratio at M = 9: 7.162, at M = 183: 1.616e+45   it falls from one M to the next in 4 of 58 steps;   first: 2.782e+10 at M = 48 to 1.931e+10 at M = 51;   steepest: 2.061e+17 at M = 75 to 5.781e+16 at M = 78
+  a = 2   n = 5   ratio at M = 15: 9.848, at M = 305: 8.817e+45   it falls from one M to the next in 1 of 58 steps;   first: 2.004e+14 at M = 105 to 7.849e+13 at M = 110;   steepest: 2.004e+14 at M = 105 to 7.849e+13 at M = 110
+  a = 1   n = 2   ratio at M = 6: 0.5538, at M = 122: 2.215e+22   it falls from one M to the next in 20 of 58 steps;   first: 1.955 at M = 8 to 0.8449 at M = 10;   steepest: 1.66e+21 at M = 116 to 3.452e+19 at M = 118
+  a = 1   n = 3   ratio at M = 9: 0.4703, at M = 183: 1.766e+21   it falls from one M to the next in 16 of 58 steps;   first: 2.754 at M = 12 to 0.9091 at M = 15;   steepest: 1.458e+8 at M = 81 to 2.243e+7 at M = 84
+  a = 1   n = 5   ratio at M = 15: 0.4868, at M = 305: 1.398e+21   it falls from one M to the next in 9 of 58 steps;   first: 3.355 at M = 20 to 0.8174 at M = 25;   steepest: 3.355 at M = 20 to 0.8174 at M = 25
+
+done
